@@ -23,7 +23,7 @@ Frontmatter has moved into a `script` tag within a `d-front-matter` tag. It is n
 <d-front-matter>
   <script id='distill-front-matter' type="text/json">{
     "title": "Why Momentum Really Works",
-    "description": "Although \" extremely useful for visualizing high-dimensional data, t-SNE plots can sometimes be mysterious or misleading.",
+    "description": "Although extremely useful for visualizing high-dimensional data, t-SNE plots can sometimes be mysterious or misleading.",
     "published": "Jan 10, 2017",
     "authors": [
       {
