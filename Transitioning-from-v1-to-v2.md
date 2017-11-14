@@ -15,6 +15,37 @@ The footnote tag `dt-fn` has been renamed `d-footnote`.
 By convention we suggest moving your `h1` and optional subheading into a new `d-title` top level element.
 Your subheading which used to be an `h2` should become a `p` tag.
 
+```html
+<!doctype html>
+<meta charset="utf-8">
+<script src="https://distill.pub/template.v2.js"></script>
+<d-front-matter>
+  <script type="text/json">{
+    "title": "Headline",
+    "description": "Description",
+    "authors": [
+      {
+        "author": "Shan Carter",
+        "authorURL": "https://",
+        "affiliation": "Google Brain",
+        "affiliationURL": "https://"
+      }
+    ],
+    "katex": {
+      "delimiters" : [
+        {"left": "$", "right": "$", "display": false}
+      ]
+    }
+  }</script>
+</d-front-matter>
+<d-title>
+  <h1>Headline</h1>
+</d-title>
+<d-byline></d-byline>
+<d-article>
+  <h2>Section Headline</h2>
+```
+
 ## New `frontmatter` tag
 
 Frontmatter has moved into a `script` tag within a `d-front-matter` tag. It is no longer written in YAML but in JSON. 
