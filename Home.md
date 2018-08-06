@@ -5,4 +5,4 @@ We often encounter similar issues when editing articles in progress. This is a c
 ### [Annotated Formulas](https://github.com/distillpub/template/wiki/Annotated-Formulas)
 Put unfamiliar symbols into context with [Annotated Formulas](https://github.com/distillpub/template/wiki/Annotated-Formulas):
 
-<img src="../images/styleguide/annotated-formulas/thumbnail.jpg" width="232px">
+<img src="images/styleguide/annotated-formulas/thumbnail.jpg" width="232px">
