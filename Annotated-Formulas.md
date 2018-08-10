@@ -37,9 +37,7 @@ A pure web-technologies solution is to use CSS absolute positioning for laying o
 
 CSS Grid is a new but already quite mature layout mode that allows a more traditional print-based grid model for CSS layout. We don't yet have a lot of experience using it for annotating formulas, but you can take a look at some [early attempts here](https://github.com/distillpub/post--simple-vae/blob/master/src/index.ejs#L126) to decide if these work better for you.
 
-<video width="534" height="216" controls preload>
-<source src="images/styleguide/annotated-formulas/css-grid-demo.mov" />
-</video>
+<img src="images/styleguide/annotated-formulas/css-grid-demo.gif" width="534px" height="216px">
 
 ### Lay out directly in LaTeX
 
