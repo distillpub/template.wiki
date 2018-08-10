@@ -36,3 +36,13 @@ A pure web-technologies solution is to use CSS absolute positioning for laying o
 ### Lay out dynamically in CSS Grid
 
 CSS Grid is a new but already quite mature layout mode that allows a more traditional print-based grid model for CSS layout. We don't yet have a lot of experience using it for annotating formulas, but you can take a look at some [early attempts here](https://github.com/distillpub/post--simple-vae/blob/master/src/index.ejs#L126) to decide if these work better for you.
+
+<video width="534" height="216" controls preload>
+<source src="images/styleguide/annotated-formulas/css-grid-demo.mov" />
+</video>
+
+### Lay out directly in LaTeX
+
+The LaTeX package `mathtools` provides the `\overbrace` and `\underbrace` macros. See an [example here](https://www.econgraphs.org/explanations/micro/public/externalities/tragedy_of_the_commons), and find the [official documentation in this PDF file](http://ftp.math.purdue.edu/mirrors/ctan.org/obsolete/info/math/voss/mathmode/Mathmode.pdf). Our LaTeX renderer, Katex, [supports these](https://github.com/Khan/KaTeX/releases/tag/v0.8.0) without specifying additional imports.
+
+<img src="images/styleguide/annotated-formulas/latex-demo.png" width="75%">
